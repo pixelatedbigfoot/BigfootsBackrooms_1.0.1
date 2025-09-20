@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bigfootsbackrooms:block/square_pool_tiles_slab"
+    },
+    "type=double": {
+      "model": "bigfootsbackrooms:block/square_pool_tiles"
+    },
+    "type=top": {
+      "model": "bigfootsbackrooms:block/square_pool_tiles_slab_top"
+    }
+  }
+}

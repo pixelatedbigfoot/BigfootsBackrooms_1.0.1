@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bigfootsbackrooms:darkness"
+  },
+  "result": {
+    "count": 1,
+    "id": "bigfootsbackrooms:darkness_stairs"
+  }
+}

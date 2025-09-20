@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bigfootsbackrooms:block/backrooms_ceiling"
+  }
+}

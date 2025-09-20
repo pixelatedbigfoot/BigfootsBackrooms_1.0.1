@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "bigfootsbackrooms:block/backrooms_wallpaper_2",
+    "side": "bigfootsbackrooms:block/backrooms_wallpaper_2",
+    "top": "bigfootsbackrooms:block/backrooms_wallpaper_2"
+  }
+}

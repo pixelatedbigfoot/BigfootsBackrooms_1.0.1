@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bigfootsbackrooms:vertical_pool_tiles"
+  },
+  "result": {
+    "count": 1,
+    "id": "bigfootsbackrooms:vertical_pool_tiles_stairs"
+  }
+}

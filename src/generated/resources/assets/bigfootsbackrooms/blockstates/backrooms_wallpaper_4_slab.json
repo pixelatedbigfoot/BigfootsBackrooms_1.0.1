@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bigfootsbackrooms:block/backrooms_wallpaper_4_slab"
+    },
+    "type=double": {
+      "model": "bigfootsbackrooms:block/backrooms_wallpaper_4"
+    },
+    "type=top": {
+      "model": "bigfootsbackrooms:block/backrooms_wallpaper_4_slab_top"
+    }
+  }
+}

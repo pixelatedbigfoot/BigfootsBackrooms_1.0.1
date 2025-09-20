@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_concrete_2": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bigfootsbackrooms:concrete_2"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:concrete_2_stairs_from_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_concrete_2"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:concrete_2_stairs_from_stonecutting"
+    ]
+  }
+}

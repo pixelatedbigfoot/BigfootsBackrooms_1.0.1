@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "bigfootsbackrooms:block/backrooms_ceiling",
+    "side": "bigfootsbackrooms:block/backrooms_ceiling",
+    "top": "bigfootsbackrooms:block/backrooms_ceiling"
+  }
+}

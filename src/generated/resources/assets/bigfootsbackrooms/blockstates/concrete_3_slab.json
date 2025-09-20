@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bigfootsbackrooms:block/concrete_3_slab"
+    },
+    "type=double": {
+      "model": "bigfootsbackrooms:block/concrete_3"
+    },
+    "type=top": {
+      "model": "bigfootsbackrooms:block/concrete_3_slab_top"
+    }
+  }
+}

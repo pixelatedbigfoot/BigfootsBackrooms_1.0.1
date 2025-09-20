@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bigfootsbackrooms:backrooms_wallpaper_2"
+  },
+  "result": {
+    "count": 1,
+    "id": "bigfootsbackrooms:backrooms_wallpaper_2_stairs"
+  }
+}

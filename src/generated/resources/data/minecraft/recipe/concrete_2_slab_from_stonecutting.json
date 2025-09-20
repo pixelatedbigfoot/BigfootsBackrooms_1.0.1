@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bigfootsbackrooms:concrete_2"
+  },
+  "result": {
+    "count": 2,
+    "id": "bigfootsbackrooms:concrete_2_slab"
+  }
+}

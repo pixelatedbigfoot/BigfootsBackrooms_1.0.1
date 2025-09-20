@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pool_wall": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bigfootsbackrooms:pool_wall"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:pool_wall_slab_from_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pool_wall"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:pool_wall_slab_from_stonecutting"
+    ]
+  }
+}

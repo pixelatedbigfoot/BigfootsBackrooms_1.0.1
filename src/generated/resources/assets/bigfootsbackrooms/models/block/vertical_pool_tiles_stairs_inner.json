@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "bigfootsbackrooms:block/vertical_pool_tiles",
+    "side": "bigfootsbackrooms:block/vertical_pool_tiles",
+    "top": "bigfootsbackrooms:block/vertical_pool_tiles"
+  }
+}

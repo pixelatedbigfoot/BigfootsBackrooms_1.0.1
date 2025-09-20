@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "bigfootsbackrooms:block/lit_backrooms_light",
+    "side": "bigfootsbackrooms:block/lit_backrooms_light",
+    "top": "bigfootsbackrooms:block/lit_backrooms_light"
+  }
+}

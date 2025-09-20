@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "bigfootsbackrooms:block/backrooms_redstone_lamp"
+    },
+    "lit=true": {
+      "model": "bigfootsbackrooms:block/backrooms_redstone_lamp_on"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_backrooms_carpet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bigfootsbackrooms:backrooms_carpet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:backrooms_carpet_slab_from_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_backrooms_carpet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:backrooms_carpet_slab_from_stonecutting"
+    ]
+  }
+}

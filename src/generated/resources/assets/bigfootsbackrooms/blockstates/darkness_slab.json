@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bigfootsbackrooms:block/darkness_slab"
+    },
+    "type=double": {
+      "model": "bigfootsbackrooms:block/darkness"
+    },
+    "type=top": {
+      "model": "bigfootsbackrooms:block/darkness_slab_top"
+    }
+  }
+}

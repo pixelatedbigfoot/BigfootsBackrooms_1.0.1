@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bigfootsbackrooms:block/vertical_pool_tiles"
+  }
+}

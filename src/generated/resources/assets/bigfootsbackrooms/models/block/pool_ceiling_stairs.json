@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "bigfootsbackrooms:block/pool_ceiling",
+    "side": "bigfootsbackrooms:block/pool_ceiling",
+    "top": "bigfootsbackrooms:block/pool_ceiling"
+  }
+}
